@@ -91,8 +91,3 @@ Backend engineer with 2.5 years in Java, Spring Boot, microservices and GCP. Goo
 - **B.Tech, Electronics & Communication**, NIT Raipur, 2020–2024: Silver Medalist, 9.53/10 GPA
 - **Deutsche Bank Cloud Engineer** and **AI Engineer** (GCP)
 - **Career Essentials in Generative AI** (Microsoft)
-
----
-
-*"On stage, one missed beat shows. In production, so does one missed test."*<br>
-<sub>Trained Bharatanatyam dancer, diploma from IKSV</sub>
