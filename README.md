@@ -77,8 +77,9 @@ Software engineer with 2.5 years in Java, Spring Boot, microservices and GCP. Go
 | **Cloud & Tools** | <img alt="Google Cloud" src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&amp;logo=googlecloud&amp;logoColor=white"> <img alt="Vertex AI" src="https://img.shields.io/badge/Vertex%20AI-1A73E8?style=flat-square"> <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white"> <img alt="Jenkins" src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&amp;logo=jenkins&amp;logoColor=white"> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white"> <img alt="Maven" src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&amp;logo=apachemaven&amp;logoColor=white"> <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white"> |
 | **Testing** | <img alt="JUnit 5" src="https://img.shields.io/badge/JUnit%205-25A162?style=flat-square&amp;logo=junit5&amp;logoColor=white"> <img alt="Mockito" src="https://img.shields.io/badge/Mockito-6A9C3A?style=flat-square"> <img alt="Selenium" src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&amp;logo=selenium&amp;logoColor=white"> <img alt="Playwright" src="https://img.shields.io/badge/Playwright-2E8B57?style=flat-square"> <img alt="Cucumber" src="https://img.shields.io/badge/Cucumber-17A35B?style=flat-square&amp;logo=cucumber&amp;logoColor=white"> <img alt="Rest Assured" src="https://img.shields.io/badge/Rest%20Assured-1E7F5C?style=flat-square"> |
 
-## Education and certifications
+## Education, awards and certifications
 
 - **B.Tech, Electronics & Communication**, NIT Raipur, 2020–2024: Silver Medalist, 9.53/10 GPA
+- **Campus Star 6.0**, The Economic Times, 2023: named among the [Brightest Engineering Minds](https://www.linkedin.com/feed/update/urn:li:activity:7080146870580224000/)
 - **Deutsche Bank Cloud Engineer** and **AI Engineer** (GCP)
 - **Career Essentials in Generative AI** (Microsoft)
