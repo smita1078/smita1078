@@ -1,10 +1,10 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Smita Prajapati, Software Engineer at Deutsche Bank"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="hero-dark.svg"><img src="hero-light.svg" width="100%" alt="Smita Prajapati, Software Engineer at Deutsche Bank"></picture>
 
-<a href="https://github.com/settings/appearance" title="Change your GitHub theme and this page follows"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/switch-dark.svg"><img src="assets/switch-light.svg" width="112" alt="Theme switch: opens your GitHub appearance settings" align="right"></picture></a>
+<a href="https://github.com/settings/appearance" title="Change your GitHub theme and this page follows"><picture><source media="(prefers-color-scheme: dark)" srcset="switch-dark.svg"><img src="switch-light.svg" width="112" alt="Theme switch: opens your GitHub appearance settings" align="right"></picture></a>
 
 [LinkedIn](https://linkedin.com/in/smita-prajapati082) &nbsp;·&nbsp; [Portfolio](https://smita1078portfolio.netlify.app) &nbsp;·&nbsp; [Email](mailto:smita.prajapati082@gmail.com)
 
-Backend engineer with 2.5 years in Java, Spring Boot, microservices and GCP. Google Summer of Code 2026 contributor to Checkstyle.
+Software engineer with 2.5 years in Java, Spring Boot, microservices and GCP. Google Summer of Code 2026 contributor to Checkstyle.
 
 ## Impact
 
@@ -23,10 +23,7 @@ Backend engineer with 2.5 years in Java, Spring Boot, microservices and GCP. Goo
 
 ## Experience
 
-<sub>Select a role to expand it.</sub>
-
-<details open>
-<summary><b>2026 · Google Summer of Code</b>, Checkstyle</summary>
+<p><b>2026 · Google Summer of Code</b>, Checkstyle</p>
 
 - 275+ merged pull requests across 4 Checkstyle repositories since January 2025
 - Built site search with 2,500+ indexed entries, and page navigation across 300+ pages
@@ -35,30 +32,20 @@ Backend engineer with 2.5 years in Java, Spring Boot, microservices and GCP. Goo
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-card-stats.vercel.app/api/card?user=smita1078&amp;repo=checkstyle/checkstyle&amp;v=8&amp;theme=dark"><img src="https://github-card-stats.vercel.app/api/card?user=smita1078&amp;repo=checkstyle/checkstyle&amp;v=8" width="480" alt="Live Checkstyle contribution stats for smita1078"></picture>
 
-</details>
-
-<details>
-<summary><b>2025 · Senior Analyst</b>, Deutsche Bank</summary>
+<p><b>2025–present · Senior Analyst</b>, Deutsche Bank</p>
 
 - RCP Excellence Award for the metadata-driven ingestion microservice
+- Winner, Coding Relay Challenge 2026: built an AI-assisted, spec-driven delivery solution with OpenSpec in a three-pair relay
 - Top Participant, Deutsche Bank Global Hackathon 2025, among 380 international teams
 
-</details>
+<p><b>2024 · Technology Analyst</b>, Deutsche Bank</p>
 
-<details>
-<summary><b>2024 · Technology Analyst</b>, Deutsche Bank</summary>
+- Joined full-time, building Java and Spring Boot microservices and Test Automation
 
-- Joined full-time, building Java and Spring Boot microservices
-
-</details>
-
-<details>
-<summary><b>2023 · Technology Analyst Intern</b>, Deutsche Bank</summary>
+<p><b>2023 · Technology Analyst Intern</b>, Deutsche Bank</p>
 
 - Deployed centralized logging with Splunk, cutting production debugging time by 30%
 - Automated regression flows with Allure reporting, improving test execution efficiency by 25%
-
-</details>
 
 ## Projects
 
@@ -71,11 +58,11 @@ Backend engineer with 2.5 years in Java, Spring Boot, microservices and GCP. Goo
 ## GitHub activity
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-gamma-nine-34.vercel.app/api?username=smita1078&amp;show_icons=true&amp;include_all_commits=true&amp;hide_rank=true&amp;card_width=467&amp;bg_color=0D1117&amp;title_color=4493F8&amp;icon_color=9198A1&amp;text_color=F0F6FC&amp;border_color=3D444D"><img src="https://github-readme-stats-gamma-nine-34.vercel.app/api?username=smita1078&amp;show_icons=true&amp;include_all_commits=true&amp;hide_rank=true&amp;card_width=467&amp;bg_color=FFFFFF&amp;title_color=0969DA&amp;icon_color=59636E&amp;text_color=1F2328&amp;border_color=D1D9E0" width="47.5%" alt="GitHub stats for smita1078"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=smita1078&amp;hide_current_streak=true&amp;background=0D1117&amp;border=3D444D&amp;stroke=3D444D&amp;sideNums=F0F6FC&amp;sideLabels=F0F6FC&amp;dates=9198A1"><img src="https://streak-stats.demolab.com/?user=smita1078&amp;hide_current_streak=true&amp;background=FFFFFF&amp;border=D1D9E0&amp;stroke=D1D9E0&amp;sideNums=1F2328&amp;sideLabels=1F2328&amp;dates=59636E" width="50.4%" alt="Total contributions and longest streak for smita1078"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-gamma-nine-34.vercel.app/api?username=smita1078&amp;show_icons=true&amp;include_all_commits=true&amp;hide_rank=true&amp;disable_animations=true&amp;card_width=467&amp;bg_color=0D1117&amp;title_color=4493F8&amp;icon_color=9198A1&amp;text_color=F0F6FC&amp;border_color=3D444D"><img src="https://github-readme-stats-gamma-nine-34.vercel.app/api?username=smita1078&amp;show_icons=true&amp;include_all_commits=true&amp;hide_rank=true&amp;disable_animations=true&amp;card_width=467&amp;bg_color=FFFFFF&amp;title_color=0969DA&amp;icon_color=59636E&amp;text_color=1F2328&amp;border_color=D1D9E0" width="47.5%" alt="GitHub stats for smita1078"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=smita1078&amp;hide_current_streak=true&amp;disable_animations=true&amp;background=0D1117&amp;border=3D444D&amp;stroke=3D444D&amp;sideNums=F0F6FC&amp;sideLabels=F0F6FC&amp;dates=9198A1"><img src="https://streak-stats.demolab.com/?user=smita1078&amp;hide_current_streak=true&amp;disable_animations=true&amp;background=FFFFFF&amp;border=D1D9E0&amp;stroke=D1D9E0&amp;sideNums=1F2328&amp;sideLabels=1F2328&amp;dates=59636E" width="50.4%" alt="Total contributions and longest streak for smita1078"></picture>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/pentagon-dark.svg"><img src="assets/pentagon-light.svg" width="98.4%" alt="Contribution mix from December 2025 to December 2026: 400+ commits, 275 pull requests, 86 code reviews, 51 issues, 24 repositories including her own"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="pentagon-dark.svg"><img src="pentagon-light.svg" width="98.4%" alt="Contribution mix from December 2025 to December 2026: 400+ commits, 275 pull requests, 86 code reviews, 51 issues, 24 repositories including her own"></picture>
 
 ## Tech stack
 
